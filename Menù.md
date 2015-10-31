@@ -4,9 +4,34 @@
 
 Il menù contiene varie sezioni,ognuna con la sua funzione:
 
-### Opzioni
-![Menu Opzioni](https://dl.dropboxusercontent.com/s/1w19imelav6k5cl/Menu%20Elimina.PNG?dl=0)
+1. **Opzioni**
 
-La sezione Opzioni, contiene due sottomenù: _Preferenze_, da dove è possibile modificare varie impostazioni del programma stesso, ed _Elimina_ , da dove è possibile eliminare alcuni o tutti i dati del programma. La funzione _Elimina_ non è reversibile, e in caso di eliminazione di tutti i dati, comporterà un riavvio del programma.
+    ![Menù Opzioni](https://dl.dropboxusercontent.com/s/1w19imelav6k5cl/Menu%20Elimina.PNG?dl=0)
 
-### Modifica
+    La sezione Opzioni, contiene due sottomenù: _Preferenze_, da dove è possibile modificare varie impostazioni del    programma stesso, ed _Elimina_ , da dove è possibile eliminare alcuni o tutti i dati del programma. La funzione  _Elimina_ non è reversibile, e in caso di eliminazione di tutti i dati, comporterà un riavvio del programma.
+
+1. **Modifica**
+
+    ![Menù Modifica](https://dl.dropboxusercontent.com/s/lviqqxbnidhwks3/Menu%20Modifica.PNG?dl=0)
+
+    La sezione Modifica permette di modificare l'immagine associata all'anime selezionato tramite la voce _Immagine Anime_
+
+1. **Visualizza**
+
+    ![Menù Visualizza](https://dl.dropboxusercontent.com/s/n3t6b6or6y3dg8c/Menu%20visualizza.PNG?dl=0)
+
+    La sezione Visualizza contiene tre voci: _Nuove Uscite_ , che permette di vedere OAV, film e special usciti il     giorno stesso, _Anime Consigliati_, che permette di vedere 5 anime consigliati da noi, _WishList_ , che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
+
+1. **Aggiungi**
+
+    ![Menù Aggiungi](https://dl.dropboxusercontent.com/s/iwv66ea0gd0zfgw/Menu%20fansub.PNG?dl=0)
+
+    La sezione Aggiungi contiene la voce _Nuovo Fansub_ che permette l'inserimento dei Fansub da cui seguite le serie.
+
+1. **Apri**
+
+    ![Menù Apri](https://dl.dropboxusercontent.com/s/acm8984d34qr8mg/Menu%20Apri.PNG?dl=0)
+
+    La sezione Apri contiene vari siti web, che raccolgono informazioni sugli Anime, facilmente apribili cliccando la voce corrispondente
+
+1. **Info**
