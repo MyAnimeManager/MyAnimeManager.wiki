@@ -8,7 +8,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù Opzioni](https://dl.dropboxusercontent.com/s/1w19imelav6k5cl/Menu%20Elimina.PNG?dl=0)
 
-    La sezione Opzioni, contiene due sottomenù: _Preferenze_, da dove è possibile modificare varie impostazioni del    programma stesso, ed _Elimina_ , da dove è possibile eliminare alcuni o tutti i dati del programma. La funzione  _Elimina_ non è reversibile, e in caso di eliminazione di tutti i dati, comporterà un riavvio del programma.
+    La sezione Opzioni, contiene due voci: _Preferenze_, da dove è possibile modificare varie impostazioni del    programma stesso, ed _Elimina_ , da dove è possibile eliminare alcuni o tutti i dati del programma. La funzione  _Elimina_ non è reversibile, e in caso di eliminazione di tutti i dati, comporterà un riavvio del programma.
 
 1. **Modifica**
 
@@ -35,3 +35,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
     La sezione Apri contiene vari siti web, che raccolgono informazioni sugli Anime, facilmente apribili cliccando la voce corrispondente
 
 1. **Info**
+
+    ![Menù info](https://dl.dropboxusercontent.com/s/a4dhepzgv754n92/Menu%20Info.PNG?dl=0)
+
+    La sezione Info contiene 3 voci: _Statistiche_, dove potete controllare il numero di anime in ogni vostra lista, _Controllo Aggiornamenti_ in cui potete lanciare un controllo manuale degli aggiornamenti del programma, _Aiuto_, dove è presente la schermata dei crediti e quella di segnalazione bug.
