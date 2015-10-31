@@ -8,6 +8,6 @@ La Seguente è la finestra principale del programma.
 
 Scegli una delle sezioni di cui vuoi sapere di più:  
 
-1. Menù.
+1. [Menù.](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Men%C3%B9)
 1. Visualizzazione dati.
 1. Visualizzazione liste.
