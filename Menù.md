@@ -8,7 +8,10 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù Opzioni](https://dl.dropboxusercontent.com/s/1w19imelav6k5cl/Menu%20Elimina.PNG?dl=0)
 
-    La sezione Opzioni, contiene due voci: [_Preferenze_](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Preferenze), da dove è possibile modificare varie impostazioni del    programma stesso, ed _Elimina_, da dove è possibile eliminare alcuni o tutti i dati del programma. La funzione  _Elimina_ non è reversibile, e in caso di eliminazione di tutti i dati, comporterà un riavvio del programma.
+    La sezione Opzioni, contiene due voci: 
+    * [**Preferenze**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Preferenze), da dove è possibile modificare varie impostazioni del programma stesso.
+    * **Elimina**, da dove è possibile eliminare alcuni o tutti i dati del programma. La funzione  _Elimina_ non è reversibile, e in caso di eliminazione di tutti i dati, comporterà un riavvio del programma.  
+  
 
 1. **Modifica**
 
@@ -16,11 +19,19 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     La sezione Modifica permette di modificare l'immagine associata all'anime selezionato tramite la voce _Immagine Anime_
 
-1. **Visualizza**
+  
+
+1. **Visualizza**  
 
     ![Menù Visualizza](https://dl.dropboxusercontent.com/s/n3t6b6or6y3dg8c/Menu%20visualizza.PNG?dl=0)
 
-    La sezione Visualizza contiene tre voci: _Nuove Uscite_, che permette di vedere OAV, film e special usciti il     giorno stesso, _Anime Consigliati_, che permette di vedere 5 anime consigliati da noi, _WishList_, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
+    La sezione Visualizza contiene tre voci: 
+
+* **Nuove Uscite**, che permette di vedere OAV, film e special usciti il giorno stesso.
+* **Anime Consigliati**, che permette di vedere 5 anime consigliati da noi.
+* **WishList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
+
+  
 
 1. **Aggiungi**
 
@@ -28,14 +39,21 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     La sezione Aggiungi contiene la voce _Nuovo Fansub_ che permette l'inserimento dei Fansub da cui seguite le serie.
 
+  
+
 1. **Apri**
 
     ![Menù Apri](https://dl.dropboxusercontent.com/s/acm8984d34qr8mg/Menu%20Apri.PNG?dl=0)
 
     La sezione Apri contiene vari siti web, che raccolgono informazioni sugli Anime, facilmente apribili cliccando la voce corrispondente
 
+  
+
 1. **Info**
 
     ![Menù info](https://dl.dropboxusercontent.com/s/a4dhepzgv754n92/Menu%20Info.PNG?dl=0)
 
-    La sezione Info contiene 3 voci: _Statistiche_, dove potete controllare il numero di anime in ogni vostra lista, _Controllo Aggiornamenti_ in cui potete lanciare un controllo manuale degli aggiornamenti del programma, _Aiuto_, dove è presente la schermata dei crediti e quella di segnalazione bug.
+    La sezione Info contiene 3 voci:
+    * **Statistiche**, dove potete controllare il numero di anime in ogni vostra lista.
+    * **Controllo Aggiornamenti** in cui potete lanciare un controllo manuale degli aggiornamenti del programma.  
+    * **Aiuto**, dove è presente la schermata dei crediti e quella di segnalazione bug.
