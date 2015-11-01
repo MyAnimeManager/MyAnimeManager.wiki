@@ -17,7 +17,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù Modifica](https://dl.dropboxusercontent.com/s/lviqqxbnidhwks3/Menu%20Modifica.PNG?dl=0)
 
-    La sezione Modifica permette di modificare l'immagine associata all'anime selezionato tramite la voce _Immagine Anime_
+    La sezione Modifica permette di modificare l'immagine associata all'anime selezionato tramite la voce **Immagine Anime**
 
   
 
@@ -27,9 +27,9 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     La sezione Visualizza contiene tre voci: 
 
-* **Nuove Uscite**, che permette di vedere OAV, film e special usciti il giorno stesso.
-* **Anime Consigliati**, che permette di vedere 5 anime consigliati da noi.
-* **WishList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
+    * **Nuove Uscite**, che permette di vedere OAV, film e special usciti il giorno stesso.
+    * **Anime Consigliati**, che permette di vedere 5 anime consigliati da noi.
+    * **WishList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
 
   
 
@@ -37,7 +37,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù Aggiungi](https://dl.dropboxusercontent.com/s/iwv66ea0gd0zfgw/Menu%20fansub.PNG?dl=0)
 
-    La sezione Aggiungi contiene la voce _Nuovo Fansub_ che permette l'inserimento dei Fansub da cui seguite le serie.
+    La sezione Aggiungi contiene la voce [**Nuovo Fansub**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Nuovo-Fansub) che permette l'inserimento dei Fansub da cui seguite le serie.
 
   
 
@@ -45,7 +45,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù Apri](https://dl.dropboxusercontent.com/s/acm8984d34qr8mg/Menu%20Apri.PNG?dl=0)
 
-    La sezione Apri contiene vari siti web, che raccolgono informazioni sugli Anime, facilmente apribili cliccando la voce corrispondente
+    La sezione Apri contiene vari siti web, che raccolgono informazioni sugli Anime, facilmente apribili cliccando la voce corrispondente.
 
   
 
