@@ -3,5 +3,6 @@
         * [Preferenze](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Preferenze)
             * [Lista Esclusioni](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Lista-Esclusioni)
             * [Personalizzazione Colori](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Personalizzazione-Colori)
+        * [Nuovo Fansub](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Nuovo-Fansub)
     * Visualizzazione dati
     * Visualizzazione Liste
