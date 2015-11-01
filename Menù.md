@@ -20,7 +20,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù Visualizza](https://dl.dropboxusercontent.com/s/n3t6b6or6y3dg8c/Menu%20visualizza.PNG?dl=0)
 
-    La sezione Visualizza contiene tre voci: _Nuove Uscite_ , che permette di vedere OAV, film e special usciti il     giorno stesso, _Anime Consigliati_, che permette di vedere 5 anime consigliati da noi, _WishList_ , che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
+    La sezione Visualizza contiene tre voci: _Nuove Uscite_, che permette di vedere OAV, film e special usciti il     giorno stesso, _Anime Consigliati_, che permette di vedere 5 anime consigliati da noi, _WishList_, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
 
 1. **Aggiungi**
 
