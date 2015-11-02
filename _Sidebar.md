@@ -6,4 +6,4 @@
         * [Nuovo Fansub](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Nuovo-Fansub)
     * [Visualizzazione liste](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Visualizzazione-Liste)
         * [Aggiunta Anime](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Aggiunta-Anime)
-    * Visualizzazione Dati
+    * [Visualizzazione Dati](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Visualizzazione-Dati)
