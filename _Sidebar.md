@@ -4,5 +4,7 @@
             * [Lista Esclusioni](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Lista-Esclusioni)
             * [Personalizzazione Colori](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Personalizzazione-Colori)
         * [Nuovo Fansub](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Nuovo-Fansub)
-    * Visualizzazione dati
     * Visualizzazione Liste
+        * Aggiunta da Anilist
+        * Aggiunta manuale
+    * Visualizzazione Dati
