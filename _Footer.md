@@ -1,1 +1,1 @@
-![](https://dl.dropboxusercontent.com/s/uh5mxc0jx5flhnt/splash.bmp?dl=0)
+![](https://dl.dropboxusercontent.com/s/ihc6rn8zlc44g2f/splash.png?dl=0)
