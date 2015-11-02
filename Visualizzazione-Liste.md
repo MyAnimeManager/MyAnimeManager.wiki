@@ -9,4 +9,4 @@ Questa sezione è composta da:
 * Barra di ricerca e lista degli anime.
 * Pulsanti **Filtro**, **Elimina Anime**, **Aggiungi Anime**.
 
-Quando un filtro è attivo, l'icona del pulsante diventa piena. È possibile cancellare un anime sia selezionandolo e cliccando il pulsante **Elimina Anime**, sia selezionandolo e cliccando Canc o BackSpace sulla tastiera.
+Quando un filtro è attivo, l'icona del pulsante diventa piena. È possibile cancellare un anime sia selezionandolo e cliccando il pulsante **Elimina Anime**, sia selezionandolo e cliccando *Canc* o *BackSpace* sulla tastiera.
