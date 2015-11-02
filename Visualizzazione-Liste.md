@@ -7,6 +7,6 @@ La visualizzazione liste è la parte sinistra della schermata principale (contra
 Questa sezione è composta da:
 * Lista a discesa per selezionare la lista di anime voluta.
 * Barra di ricerca e lista degli anime.
-* Pulsanti **Filtro**, **Elimina Anime**, **Aggiungi Anime**.
+* Pulsanti **Filtro**, **Elimina Anime**, [**Aggiungi Anime**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Aggiunta-Anime).
 
-Quando un filtro è attivo, l'icona del pulsante diventa piena. È possibile cancellare un anime sia selezionandolo e cliccando il pulsante **Elimina Anime**, sia selezionandolo e cliccando *Canc* o *BackSpace* sulla tastiera.
+Quando un filtro è attivo, l'icona del pulsante diventa piena. È possibile cancellare un anime sia selezionandolo e cliccando il pulsante **Elimina Anime**, sia selezionandolo e premendo *Canc* o *BackSpace* sulla tastiera.
