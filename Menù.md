@@ -53,7 +53,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù info](https://dl.dropboxusercontent.com/s/a4dhepzgv754n92/Menu%20Info.PNG?dl=0)
 
-    La sezione Info contiene 3 voci:
+    La sezione Info contiene o(3) voci:
     * **Statistiche**, dove potete controllare il numero di anime in ogni vostra lista.
     * **Controllo Aggiornamenti** in cui potete lanciare un controllo manuale degli aggiornamenti del programma.  
     * **Wiki.**
