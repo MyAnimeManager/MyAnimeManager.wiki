@@ -5,6 +5,5 @@
             * [Personalizzazione Colori](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Personalizzazione-Colori)
         * [Nuovo Fansub](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Nuovo-Fansub)
     * [Visualizzazione liste](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Visualizzazione-Liste)
-        * Aggiunta da Anilist
-        * Aggiunta manuale
+        * Aggiunta Anime
     * Visualizzazione Dati
