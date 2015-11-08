@@ -1,7 +1,8 @@
 # Come installare Java 1.8
 ***
 Prima di installare Java, bisogna sapere se il sistema operativo è a 32 o 64 bit. Un metodo veloce per scoprirlo è andare su *Risorse del Computer* --> */C:* e controllare se ci sono due cartelle una chiamata *Programmi* e l'altra *Programmi(x86)*, in tal caso avete un sistema operativo a 64 bit, se invece avete solo la cartella *Programmi* è a 32 bit.
-Un altro modo di capire a quanti bit è il vostro sistema operativo è andare su *Pannello di Controllo*--> *Sistema e Sicurezza*--> *Sistema* e qui troverete la voce *Tipo Sistema:...* che vi indicherà il numero di bit del sistema operativo.
+
+Un altro modo di capire a quanti bit è il vostro sistema operativo è andare su *Pannello di Controllo* --> *Sistema e Sicurezza* --> *Sistema* e qui troverete la voce *Tipo Sistema:...* che vi indicherà il numero di bit del sistema operativo.
 
 Istruzioni per l'installazione:
 
