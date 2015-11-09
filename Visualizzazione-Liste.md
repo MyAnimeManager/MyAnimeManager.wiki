@@ -9,4 +9,4 @@ Questa sezione è composta da:
 * Barra di ricerca e lista degli anime.
 * Pulsanti **Filtro**, **Elimina Anime**, [**Aggiungi Anime**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Aggiunta-Anime).
 
-Quando un filtro è attivo, l'icona del pulsante diventa piena. È possibile cancellare un anime sia selezionandolo e cliccando il pulsante **Elimina Anime**, sia selezionandolo e premendo *Canc* o *BackSpace* sulla tastiera.
+Quando un filtro è attivo, l'icona del pulsante diventa piena. Cliccandoci col tasto destro del mouse, è possibile rimuovere i filtri senza aprire la finestra di selezione filtri. È possibile cancellare un anime sia selezionandolo e cliccando il pulsante **Elimina Anime**, sia selezionandolo e premendo *Canc* o *BackSpace* sulla tastiera.
