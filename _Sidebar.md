@@ -7,4 +7,5 @@
     * [Visualizzazione liste](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Visualizzazione-Liste)
         * [Aggiunta Anime](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Aggiunta-Anime)
     * [Visualizzazione Dati](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Visualizzazione-Dati)
+    * [My Anime Musics](https://github.com/MyAnimeManager/MyAnimeManager/wiki/My-Anime-Music)
 * [Installazione Java 8](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Installazione-Java-8)
