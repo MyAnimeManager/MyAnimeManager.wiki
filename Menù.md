@@ -30,6 +30,8 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
     * **Nuove Uscite**, che permette di vedere OAV, film e special usciti il giorno stesso.
     * **Anime Consigliati**, che permette di vedere 5 anime consigliati da noi.
     * **WishList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
+    * **NewsBoard**, che farà aprire sulla parte inferiore la newsboard di alcuni fansub. (Per ora solamente quella di Red Anime Database).
+    * **My Anime Musics**, che apre una finestra in cui è possibile scaricare e ascoltare alcune canzoni, riguardanti anime o artisti correlati ad essi.
 
   
 
@@ -56,6 +58,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
     La sezione Info contiene 5 voci:
     * **Statistiche**, dove potete controllare il numero di anime in ogni vostra lista.
     * **Controllo Aggiornamenti** in cui potete lanciare un controllo manuale degli aggiornamenti del programma.  
+    * **Ringraziamenti.**
+    * **Segnalazione bug.**
     * **Wiki.**
     * **Crediti.**
-    * **Segnalazione bug.**
