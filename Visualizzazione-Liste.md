@@ -2,7 +2,7 @@
 ***
 La visualizzazione liste è la parte sinistra della schermata principale (contrassegnata dal 3 nell'immagine seguente).
 
-![Finestra Principale](https://dl.dropboxusercontent.com/s/fizxi3cl4zreng2/Finestra%20Principale.png?dl=0)
+![Finestra Principale](https://dl.dropboxusercontent.com/s/tssa16uotmgok70/Finestra%20Principale.png?dl=0)
 
 Questa sezione è composta da:
 * Lista a discesa per selezionare la lista di anime voluta.
