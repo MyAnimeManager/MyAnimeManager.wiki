@@ -60,7 +60,8 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
     La sezione Info contiene 5 voci:
     * **Statistiche**, dove potete controllare il numero di anime in ogni vostra lista.
     * **Controllo Aggiornamenti** in cui potete lanciare un controllo manuale degli aggiornamenti del programma.  
-    * **Ringraziamenti.**
-    * **Segnalazione bug.**
+    * **Sostenitori.** dove sono presenti tutti coloro che hanno donato al programma.
+    * **Collaboratori.**
+    * **Segnalazioni.**
     * **Wiki.**
     * **Crediti.**
