@@ -33,7 +33,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
     * **WishList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
     * **DropList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire gli anime che sono stati droppati.
     * **NewsBoard**, che farà aprire sulla parte inferiore la newsboard di alcuni fansub. (Per ora solamente quella di Red Anime Database).
-    * [**My Anime Musics**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/My-Anime-Music), che apre una finestra in cui è possibile scaricare e ascoltare alcune canzoni, riguardanti anime o artisti correlati ad essi.
+    * [**MyAnimeMusics**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/MyAnimeMusics), che apre una finestra in cui è possibile scaricare e ascoltare alcune canzoni, riguardanti anime o artisti correlati ad essi.
 
   
 
