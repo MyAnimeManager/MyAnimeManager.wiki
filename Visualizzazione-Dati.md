@@ -15,9 +15,10 @@ I dati visualizzati sono:
 * Giorno di uscita. Viene utilizzato dal filtro uscite del giorno e permette di segnare il giorno della settimana in cui esce un nuovo episodio.
 * Tipo. Visualizza il tipo di anime.
 * Note. Permette l'inserimento di note personali associate all'anime.
-* Più Informazioni. Apre il link alla pagina di Anilist dell'anime.
+* Più Informazioni. Apre una lista di link con informazioni relativi all'anime.
 
-Sono presenti inoltre 3 pulsanti:
+Sono presenti inoltre 4 pulsanti:
 * Aggiornamento Dati Manuale: è il pulsante con le due frecce. Premendolo verrà aperta una finestra in cui verrà chiesto di selezionare i dati da aggiornare. Se l'aggiornamento automatico è attivo, al centro di esso sarà presente una A.
 * Concluso: permette di spostare l'anime nella lista Anime Completati.
 * Concluso da Vedere: permette di spostare l'anime nella lista Completi da Vedere.
+* Drop: permette di spostare l'anime nella Droplist.
