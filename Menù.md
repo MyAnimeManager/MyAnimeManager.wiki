@@ -8,8 +8,9 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
 
     ![Menù Opzioni](https://dl.dropboxusercontent.com/s/1w19imelav6k5cl/Menu%20Elimina.PNG?dl=0)
 
-    La sezione Opzioni, contiene due voci: 
+    La sezione Opzioni, contiene tre voci: 
     * [**Preferenze**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/Preferenze), da dove è possibile modificare varie impostazioni del programma stesso.
+    * **Importa/Esporta**, da dove è possibile importare/esportare la lista dei propri anime, sia localmente che da/su MyAnimeList.
     * **Elimina**, da dove è possibile eliminare alcuni o tutti i dati del programma. La funzione  _Elimina_ non è reversibile, e in caso di eliminazione di tutti i dati, comporterà un riavvio del programma.  
   
 
@@ -30,6 +31,7 @@ Il menù contiene varie sezioni,ognuna con la sua funzione:
     * **Nuove Uscite**, che permette di vedere OAV, film e special usciti il giorno stesso.
     * **Anime Consigliati**, che permette di vedere 5 anime consigliati da noi.
     * **WishList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire degli anime senza averne i dati.
+    * **DropList**, che farà aprire a sinistra della finestra principale una piccola finestra con una lista, in cui è possibile inserire gli anime che sono stati droppati.
     * **NewsBoard**, che farà aprire sulla parte inferiore la newsboard di alcuni fansub. (Per ora solamente quella di Red Anime Database).
     * [**My Anime Musics**](https://github.com/MyAnimeManager/MyAnimeManager/wiki/My-Anime-Music), che apre una finestra in cui è possibile scaricare e ascoltare alcune canzoni, riguardanti anime o artisti correlati ad essi.
 
