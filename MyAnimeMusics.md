@@ -2,7 +2,7 @@
 ***
 Questa finestra permette di scaricare, ascoltare ed esportare varie canzoni, riguardanti anime o di artisti associati ad essi.
 
-![My Anime Musics](https://dl.dropboxusercontent.com/s/w3bkuu51ogq11th/My%20Anime%20Musics.PNG?dl=0)
+![MyAnimeMusics](https://dl.dropboxusercontent.com/s/w3bkuu51ogq11th/My%20Anime%20Musics.PNG?dl=0)
 
 Dopo la prima apertura, il programma aggiornerà automaticamente la lista delle canzoni disponibili. Una volta scaricati i dati verranno aggiornati solamente in caso di aggiunte di nuove canzoni, segnalate con una finestra all'apertura del programma.
 
