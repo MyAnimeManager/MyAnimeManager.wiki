@@ -1,4 +1,4 @@
-#My Anime Musics
+#MyAnimeMusics
 ***
 Questa finestra permette di scaricare, ascoltare ed esportare varie canzoni, riguardanti anime o di artisti associati ad essi.
 
